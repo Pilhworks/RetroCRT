@@ -1,0 +1,672 @@
+{
+ "source": "MSN Messenger 7.5.0322 msnmsgr.exe PNG 727 (1501x19 strip) cut to 19x19, via github.com/anisayari/codex-messenger",
+ "attested_by": "https://web.archive.org/web/20140204231459id_/http://messenger.msn.com/Resource/Emoticons.aspx",
+ "emoticons": [
+  {
+   "index": 0,
+   "label": "Smile",
+   "codes": [
+    ":-)",
+    ":)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 1,
+   "label": "Open-mouthed smile",
+   "codes": [
+    ":-D",
+    ":d"
+   ],
+   "attested": true
+  },
+  {
+   "index": 2,
+   "label": "Winking smile",
+   "codes": [
+    ";-)",
+    ";)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 3,
+   "label": "Surprised smile",
+   "codes": [
+    ":-O",
+    ":o"
+   ],
+   "attested": true
+  },
+  {
+   "index": 4,
+   "label": "Smile with tongue out",
+   "codes": [
+    ":-P",
+    ":p"
+   ],
+   "attested": true
+  },
+  {
+   "index": 5,
+   "label": "Hot smile",
+   "codes": [
+    "(H)",
+    "(h)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 6,
+   "label": "Angry smile",
+   "codes": [
+    ":-@",
+    ":@"
+   ],
+   "attested": true
+  },
+  {
+   "index": 7,
+   "label": "Embarrassed smile",
+   "codes": [
+    ":-$",
+    ":$"
+   ],
+   "attested": true
+  },
+  {
+   "index": 8,
+   "label": "Confused smile",
+   "codes": [
+    ":-S",
+    ":s"
+   ],
+   "attested": true
+  },
+  {
+   "index": 9,
+   "label": "Sad smile",
+   "codes": [
+    ":-(",
+    ":("
+   ],
+   "attested": true
+  },
+  {
+   "index": 10,
+   "label": "Crying face",
+   "codes": [
+    ":'("
+   ],
+   "attested": true
+  },
+  {
+   "index": 11,
+   "label": "Disappointed smile",
+   "codes": [
+    ":-|",
+    ":|"
+   ],
+   "attested": true
+  },
+  {
+   "index": 12,
+   "label": "Devil",
+   "codes": [
+    "(6)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 13,
+   "label": "Angel",
+   "codes": [
+    "(A)",
+    "(a)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 14,
+   "label": "Red heart",
+   "codes": [
+    "(L)",
+    "(l)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 15,
+   "label": "Broken heart",
+   "codes": [
+    "(U)",
+    "(u)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 16,
+   "label": "Messenger",
+   "codes": [
+    "(M)",
+    "(m)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 17,
+   "label": "Cat face",
+   "codes": [
+    "(@)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 18,
+   "label": "Dog face",
+   "codes": [
+    "(&)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 19,
+   "label": "Sleeping half-moon",
+   "codes": [
+    "(S)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 20,
+   "label": "Star",
+   "codes": [
+    "(*)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 21,
+   "label": "Filmstrip",
+   "codes": [
+    "(~)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 22,
+   "label": "Note",
+   "codes": [
+    "(8)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 23,
+   "label": "E-mail",
+   "codes": [
+    "(E)",
+    "(e)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 24,
+   "label": "Red rose",
+   "codes": [
+    "(F)",
+    "(f)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 25,
+   "label": "Wilted rose",
+   "codes": [
+    "(W)",
+    "(w)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 26,
+   "label": "Clock",
+   "codes": [
+    "(O)",
+    "(o)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 27,
+   "label": "Red lips",
+   "codes": [
+    "(K)",
+    "(k)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 28,
+   "label": "Gift with a bow",
+   "codes": [
+    "(G)",
+    "(g)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 29,
+   "label": "Birthday cake",
+   "codes": [
+    "(^)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 30,
+   "label": "Camera",
+   "codes": [
+    "(P)",
+    "(p)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 31,
+   "label": "Light bulb",
+   "codes": [
+    "(I)",
+    "(i)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 32,
+   "label": "Coffee cup",
+   "codes": [
+    "(C)",
+    "(c)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 33,
+   "label": "Telephone receiver",
+   "codes": [
+    "(T)",
+    "(t)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 34,
+   "label": "Left hug",
+   "codes": [
+    "({)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 35,
+   "label": "Right hug",
+   "codes": [
+    "(})"
+   ],
+   "attested": true
+  },
+  {
+   "index": 36,
+   "label": "Beer mug",
+   "codes": [
+    "(B)",
+    "(b)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 37,
+   "label": "Martini glass",
+   "codes": [
+    "(D)",
+    "(d)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 38,
+   "label": "Boy",
+   "codes": [
+    "(Z)",
+    "(z)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 39,
+   "label": "Girl",
+   "codes": [
+    "(X)",
+    "(x)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 40,
+   "label": "Thumbs up",
+   "codes": [
+    "(Y)",
+    "(y)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 41,
+   "label": "Thumbs down",
+   "codes": [
+    "(N)",
+    "(n)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 42,
+   "label": "Vampire bat",
+   "codes": [
+    ":-[",
+    ":["
+   ],
+   "attested": true
+  },
+  {
+   "index": 43,
+   "label": "Goat",
+   "codes": [
+    "(nah)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 44,
+   "label": "Handcuffs",
+   "codes": [
+    "(%)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 45,
+   "label": "Sun",
+   "codes": [
+    "(#)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 46,
+   "label": "Rainbow",
+   "codes": [
+    "(R)",
+    "(r)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 47,
+   "label": "Don't tell anyone smile",
+   "codes": [
+    ":-#"
+   ],
+   "attested": true
+  },
+  {
+   "index": 48,
+   "label": "Baring teeth smile",
+   "codes": [
+    "8o|"
+   ],
+   "attested": true
+  },
+  {
+   "index": 49,
+   "label": "Nerd smile",
+   "codes": [
+    "8-|"
+   ],
+   "attested": true
+  },
+  {
+   "index": 50,
+   "label": "Sarcastic smile",
+   "codes": [
+    "^o)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 51,
+   "label": "Secret telling smile",
+   "codes": [
+    ":-*"
+   ],
+   "attested": true
+  },
+  {
+   "index": 52,
+   "label": "Sick smile",
+   "codes": [
+    "+o("
+   ],
+   "attested": true
+  },
+  {
+   "index": 53,
+   "label": "Snail",
+   "codes": [
+    "(sn)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 54,
+   "label": "Turtle",
+   "codes": [
+    "(tu)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 55,
+   "label": "Plate",
+   "codes": [
+    "(pl)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 56,
+   "label": "Bowl",
+   "codes": [
+    "(||)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 57,
+   "label": "Pizza",
+   "codes": [
+    "(pi)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 58,
+   "label": "Soccer ball",
+   "codes": [
+    "(so)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 59,
+   "label": "Auto",
+   "codes": [
+    "(au)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 60,
+   "label": "Airplane",
+   "codes": [
+    "(ap)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 61,
+   "label": "Umbrella",
+   "codes": [
+    "(um)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 62,
+   "label": "Island with a palm tree",
+   "codes": [
+    "(ip)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 63,
+   "label": "Computer",
+   "codes": [
+    "(co)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 64,
+   "label": "Mobile phone",
+   "codes": [
+    "(mp)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 65,
+   "label": "Be right back",
+   "codes": [
+    "(brb)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 66,
+   "label": "Storm cloud",
+   "codes": [
+    "(st)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 67,
+   "label": "Fingers crossed",
+   "codes": [
+    "(yn)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 68,
+   "label": "High five!",
+   "codes": [
+    "(h5)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 69,
+   "label": "Money",
+   "codes": [
+    "(mo)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 70,
+   "label": "Black sheep",
+   "codes": [
+    "(bah)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 71,
+   "label": "I don't know smile",
+   "codes": [
+    ":^)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 72,
+   "label": "Thinking smile",
+   "codes": [
+    "*-)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 73,
+   "label": "Lightning",
+   "codes": [
+    "(li)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 74,
+   "label": "Party smile",
+   "codes": [
+    "<:o)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 75,
+   "label": "Eye-rolling smile",
+   "codes": [
+    "8-)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 76,
+   "label": "Cigarette",
+   "codes": [
+    "(ci)"
+   ],
+   "attested": false
+  },
+  {
+   "index": 77,
+   "label": "Sleepy smile",
+   "codes": [
+    "|-)"
+   ],
+   "attested": true
+  },
+  {
+   "index": 78,
+   "label": "System error",
+   "codes": [
+    "(xx)"
+   ],
+   "attested": false
+  }
+ ],
+ "note": "index -> msn_src/emoticons/emoticon-NNN.png (MSN Messenger 7.5 art, Microsoft, personal use)"
+}

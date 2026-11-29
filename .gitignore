@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# your own songs (list them in WMPLibrary.lua; only the README is tracked)
+My Music/*
+!My Music/README.txt
+
+# OS / editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp

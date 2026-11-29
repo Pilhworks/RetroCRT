@@ -1,0 +1,35 @@
+## Interface: 16001
+## Title: |cff8cff9aRetro|r|cffffffffCRT|r
+## Notes: Makes the game look and feel like it's running on a 90s CRT monitor: 4:3 tube with black bars, scanlines, phosphor mask, curvature and a real power-on sequence. Type /crt for the on-screen menu.
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\RetroCRT\Media\icon
+## SavedVariables: RetroCRTDB
+
+Core.lua
+Overlay.lua
+Effects.lua
+Monitor.lua
+OSD.lua
+ActionBars.lua
+Idle.lua
+PowerSave.lua
+Screensaver.lua
+PhoneBuzz.lua
+MsnSound.lua
+Taskbar.lua
+WM.lua
+Desktop.lua
+StartMenu.lua
+Balloon.lua
+Tray.lua
+Security.lua
+MSN.lua
+MSNChat.lua
+IE.lua
+Web.lua
+Web2.lua
+Paint.lua
+Accessories.lua
+Games.lua
+WMP.lua
+WMPLibrary.lua

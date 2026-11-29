@@ -1,0 +1,8 @@
+<Bindings>
+	<Binding name="RETROCRT_POWER" header="RETROCRT" category="ADDONS">
+		RetroCRT_TogglePower()
+	</Binding>
+	<Binding name="RETROCRT_MENU" category="ADDONS">
+		RetroCRT_ToggleMenu()
+	</Binding>
+</Bindings>

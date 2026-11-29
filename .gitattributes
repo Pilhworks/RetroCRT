@@ -1,0 +1,10 @@
+* text=auto
+*.tga binary
+*.ogg binary
+*.mp3 binary
+*.wav binary
+*.ttf binary
+*.png binary
+*.ico binary
+*.webp binary
+*.jpg binary
