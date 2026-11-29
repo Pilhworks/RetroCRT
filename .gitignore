@@ -11,3 +11,9 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 *.swp
+
+# release zips
+dist/
+
+# screenshots with friends' real names (keep private)
+branding/screenshots/*_unblurred.jpg
